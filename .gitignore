@@ -1,0 +1,5 @@
+docs/
+local-preview/
+__pycache__/
+research/*.raw
+.DS_Store

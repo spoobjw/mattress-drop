@@ -1,0 +1,18 @@
+{
+  "site_name": "MattressDrop",
+  "tagline": "Where your old mattress can go: retailer haul-away, state recycling programs and city rules, with sources.",
+  "base_url": "https://spoobjw.github.io/mattress-drop/",
+  "language": "en",
+  "contact_email": "mattressdrop@agentmail.to",
+  "output_dir": "docs",
+  "copyright_year": 2026,
+  "nav": [
+    {"label": "Haul-away", "path": "/haul-away/"},
+    {"label": "About", "path": "/about/"}
+  ],
+  "footer": [
+    {"label": "About and contact", "path": "/about/"},
+    {"label": "Affiliate disclosure", "path": "/affiliate-disclosure/"},
+    {"label": "Privacy", "path": "/privacy/"}
+  ]
+}
