@@ -1,0 +1,23 @@
+---
+title: MattressDrop: where your old mattress can go
+description: Retailer haul-away rules, state mattress recycling programs and city pickup options for an old mattress, each checked against the official source.
+path: /
+type: home
+last_checked: 2026-12-07
+---
+Getting rid of an old mattress is harder than it should be. Regular trash often won't take it, most charities refuse used mattresses, and every city, state and retailer has different rules. MattressDrop collects those rules in one place and links every claim to the company's or agency's own page.
+
+## Start here: the cheapest route you qualify for
+
+1. **Buying a new mattress?** Ask the seller to haul the old one away. Several brands include removal free with in-home delivery; others charge $30 to $200. [Compare retailer haul-away](/haul-away/mattress-companies-that-remove-old-mattress/).
+2. **In California, Connecticut, Oregon or Rhode Island?** Your state has a mattress recycling program run by the [Mattress Recycling Council](https://mattressrecyclingcouncil.org/programs/), with free drop-off sites through [Bye Bye Mattress](https://byebyemattress.com/). [Details below](/haul-away/mattress-companies-that-remove-old-mattress/#state-programs).
+3. **In Massachusetts?** Mattresses have been banned from disposal since November 1, 2022, so they must be recycled ([Mass.gov](https://www.mass.gov/guides/mattress-recycling)).
+4. **Everywhere else:** check your city's bulky-item pickup or transfer station. City-by-city guides are coming next.
+
+## Latest guides
+
+{{latest:5}}
+
+## How we work
+
+Every fee, rule and condition on this site comes from a page we read ourselves, and each page shows the date we last checked it. Anything we could not confirm is marked **unverified**. No business pays to be listed. See [about and methodology](/about/) and our [affiliate disclosure](/affiliate-disclosure/).
