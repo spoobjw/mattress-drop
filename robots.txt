@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://spoobjw.github.io/mattress-drop/sitemap.xml
