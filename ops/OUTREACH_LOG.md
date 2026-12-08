@@ -5,3 +5,5 @@ Outreach mailbox: mattressdrop@agentmail.to (display name "Brian Witherspoon"). 
 | Date (America/Denver) | Program / company | Channel | To | Sent by | Summary | Reply / status | Next step + date | Terms agreed |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 2026-12-07 | All programs in AFFILIATES.md | research only | n/a | n/a | First-party pages read; drafts written in OUTREACH_DRAFTS.md (Saatva, LoadUp, Nectar). Inbox mattressdrop@agentmail.to created and put on the site. | Nothing sent or submitted | Await Brian's approval | none |
+| 2026-12-07 | (daily monitor) | inbox check | mattressdrop@agentmail.to | n/a | Checked inbox | 0 threads / no replies | Check again tomorrow | none |
+| 2026-12-07 | Saatva | email (AgentMail) | affsaatva@gmail.com | M2 as Brian Witherspoon, approved by Brian | Publisher inquiry sent exactly as drafted (OUTREACH_DRAFTS.md #1); asked for commission/cookie terms and description rules before Awin application. threadId 65161ff4-0c1b-40cd-b264-3b1c144f7474 | Awaiting reply | Daily monitor checks inbox; follow up ~2026-12-14 if no reply (draft for Brian) | none |

@@ -1,7 +1,7 @@
 # OUTREACH DRAFTS (NOT SENT; need Brian's approval of each exact message)
 From: Brian Witherspoon <mattressdrop@agentmail.to>. Do not send until Brian approves; then log in OUTREACH_LOG.md.
 
-## 1. Saatva affiliate team (email)
+## 1. Saatva affiliate team (email) — SENT 2026-12-07 with Brian's approval
 To: affsaatva@gmail.com (address published on Saatva's Awin merchant profile, https://ui.awin.com/merchant-profile/88129)
 Subject: Publisher inquiry: MattressDrop (old-mattress removal guide)
 
