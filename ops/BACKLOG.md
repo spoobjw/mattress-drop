@@ -3,7 +3,7 @@
 | --- | --- | --- | --- | --- | --- |
 | 0 | /haul-away/mattress-companies-that-remove-old-mattress/ | mattress companies that remove old mattress | haul-away | first page | done 2026-12-07 |
 | 1 | /donate/does-goodwill-take-mattresses/ | does goodwill take mattresses | donate | Regional Goodwill pages; count accept/refuse; new hub `donate` | done 2026-12-07 |
-| 2 | /states/california-mattress-recycling/ | california mattress recycling free drop off | states | byebyemattress.com CA, MRC, CalRecycle; retailer take-back rule (cite statute text) | todo |
+| 2 | /states/california-mattress-recycling/ | california mattress recycling free drop off | states | byebyemattress.com CA, MRC, CalRecycle; retailer take-back rule (cite statute text). Built with PRC 42992 text, LA/SF/San Diego city examples; new hub `states` (not in nav until 2+ pages) | done 2026-12-08 |
 | 3 | /haul-away/does-mattress-firm-take-old-mattress/ | does mattress firm take old mattress | haul-away | mattressfirm.com product page add-on price, CA form | todo |
 | 4 | /haul-away/does-costco-take-old-mattress/ | does costco haul away old mattress | haul-away | Costco haul-away + mattress delivery PDFs | todo |
 | 5 | /donate/does-salvation-army-take-mattresses/ | does salvation army take mattresses | donate | satruck.org FAQ + local centers | todo |
@@ -21,13 +21,16 @@
 | 17 | /guides/how-to-bag-a-mattress-for-pickup/ | mattress bag for bulk pickup | guides | city rules requiring bags (NYC, Philly, DC, Denver, Boston) | todo |
 | 18 | /guides/bed-bug-mattress-disposal/ | how to dispose of mattress with bed bugs | guides | city/agency guidance (seal, label) | todo |
 | 19 | /donate/where-to-donate-a-mattress/ | where can i donate a mattress | donate | furniture banks, local charities that accept | todo |
-| 20 | /cities/los-angeles-mattress-disposal/ | los angeles mattress pickup free | cities | LASAN bulky item | todo |
+| 20 | /cities/los-angeles-mattress-disposal/ | los angeles mattress pickup free | cities | LASAN bulky item (read 2026-12-08: https://sanitation.lacity.gov/services/schedule-bulky-item-pickup unlimited free, monthly drop-off; already summarized on CA page) | todo |
 | 21 | /cities/chicago-mattress-disposal/ | chicago mattress disposal | cities | chicago.gov streets & san; demand evidence: https://www.reddit.com/r/AskChicago/comments/1wcyelh/it_is_impossible_to_throw_away_a_mattress_in/ | todo |
 | 22 | /guides/box-spring-disposal/ | how to get rid of a box spring | guides | retailer + city rules | todo |
 | 23 | /haul-away/does-wayfair-take-old-mattress/ | does wayfair remove old mattress | haul-away | wayfair help | todo |
 | 24 | /cities/phoenix-mattress-disposal/ | phoenix bulk trash mattress | cities | phoenix.gov bulk trash | todo |
+| 26 | /cities/austin-mattress-disposal/ | where to dispose of mattress austin | cities | austintexas.gov bulk collection; demand evidence: https://www.reddit.com/r/Austin/comments/1wqw174/where_to_go_for_mattress_disposal/ | todo |
+| 27 | /cities/omaha-mattress-disposal/ | what to do with old mattress omaha | cities | cityofomaha.org; demand evidence: https://www.reddit.com/r/Omaha/comments/1v1xfz5/what_to_do_with_my_old_mattress/ | todo |
 | 25 | /guides/futon-and-crib-mattress-disposal/ | how to dispose of crib mattress | guides | Bye Bye Mattress acceptance (crib only CT, futon only CA) | todo |
 Hub rule: when a page introduces a new hub (donate, states, cities, guides), also add `content/<hub>.md` (type: hub, `{{pages:<hub>}}`) and a nav entry in config.json if it has 2+ pages.
 
 ## Monitor notes
 - 2026-12-07 daily monitor: X last 24h had no specific disposal questions worth a new page (mostly new-mattress chatter). Competitor spotted: "CurbRules" free city disposal guide site (59 guides, built with Grok Bot) https://x.com/Jeremy_NavyVet/status/2129726661893538223 . Ranking unchanged; no search volumes available.
+- 2026-12-08 daily monitor: X last ~24h had only a UK hauler ad and a Utah landfill notice (Box Elder County, '$5 per mattress', https://x.com/THETH1CONE/status/2130234290713596341); no strong new page. Reddit search surfaced older city threads (Austin, Omaha) -> added rows 26-27 at bottom (low priority, posting dates not confirmed as last day). For #7 Massachusetts: town bulky fees seen in search for Brookline, Salem, Springfield MA (read first-party pages before citing): https://www.brooklinema.gov/3758/Bulky-Items-Overflow-Waste https://www.salemma.gov/627/Trash-Regulations-Hazardous-Items https://www.springfield-ma.gov/dpw/bulk-pickup . Ranking unchanged; no search volumes available.
