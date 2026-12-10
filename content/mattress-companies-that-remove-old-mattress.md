@@ -7,7 +7,7 @@ hub: haul-away
 published: 2026-12-07
 last_checked: 2026-12-07
 ---
-**Short answer:** Saatva and Tempur-Pedic include old-mattress removal with their standard delivery at no extra charge. Purple includes it with its Rejuvenate line. Casper, Nectar, Avocado and Purple's other lines charge for in-home delivery with removal ($30 to $249 depending on the brand and option). Costco and Sleep Number offer it with some delivery options. Mattress Firm's free haul-away form covers California deliveries only. Almost every company removes **one old mattress per new one** and can refuse a mattress that is stained, wet or infested.
+**Short answer:** Saatva and Tempur-Pedic include old-mattress removal with their standard delivery at no extra charge. Purple includes it with its Rejuvenate line. Casper, Nectar, Avocado and Purple's other lines charge for in-home delivery with removal ($30 to $249 depending on the brand and option). Costco and Sleep Number offer it with some delivery options. Mattress Firm charges $109.99 for setup with haul-away, free only for California deliveries. Almost every company removes **one old mattress per new one** and can refuse a mattress that is stained, wet or infested.
 
 <div class="notice">We read each company's own help or delivery page on 2026-12-07. Prices and availability change and can depend on your ZIP code, so confirm at checkout. This page contains no affiliate links.</div>
 
@@ -23,7 +23,7 @@ last_checked: 2026-12-07
 | [Avocado](#avocado) | Yes, with In-Home Delivery & Setup | Delivery from $249, removal adds $30; removal included in CA, NH, RI | Not available with standard or curbside shipping |
 | [Sleep Number](#sleep-number) | Yes | Included with Ultimate delivery; optional add-on with Doorstep and Premium | Add-on price not listed on the page we read |
 | [Costco](#costco) | In select areas ("Haul Away") | Not listed on the page we read | One-for-one, like item; must be ready at delivery; no contaminated items |
-| [Mattress Firm](#mattress-firm) | Free in California; paid elsewhere | Free for California deliveries; out-of-state price **unverified** | California form: within 30 days, one-to-one, adult present |
+| [Mattress Firm](#mattress-firm) | Free in California; paid elsewhere | $109.99 Setup and Haul Away ($159.99 with adjustable base); free for California deliveries | One-for-one; not with FedEx/UPS shipping; California form: within 30 days, adult present |
 
 ## Company by company
 
@@ -64,7 +64,7 @@ Costco's Haul Away is "available in select areas" and covers boxed and innerspri
 
 ### Mattress Firm
 
-Mattress Firm's [mattress removal request form](https://www.mattressfirm.com/haulawayrequestform) applies only to deliveries in California: buy a new mattress, foundation or futon for delivery to a California address and you can have a used one picked up from the same address within 30 days at no additional cost. Pickup is one-to-one, unsanitary items are refused, and an adult must be present to sign. Outside California, Mattress Firm sells a setup and haul-away add-on on product pages; we could not confirm the current price on a page we could read, so treat any figure you see as **unverified** until checkout.
+Mattress Firm's [mattress removal request form](https://www.mattressfirm.com/haulawayrequestform) applies only to deliveries in California: buy a new mattress, foundation or futon for delivery to a California address and you can have a used one picked up from the same address within 30 days at no additional cost. Pickup is one-to-one, unsanitary items are refused, and an adult must be present to sign. Outside California, product pages we read on 2026-12-09 list "Mattress Setup and Haul Away" at $109.99 ($159.99 with adjustable-base setup), with "Removal of old mattress set (equal to the number of pieces purchased)" ([product page](https://www.mattressfirm.com/basic-innerspring-mattress/5637148499.p)); orders shipped by FedEx or UPS don't include haul-away ([delivery FAQ](https://www.mattressfirm.com/track)). Full rules: [does Mattress Firm take your old mattress?](/haul-away/does-mattress-firm-take-old-mattress/)
 
 ## Rules almost every company shares
 
