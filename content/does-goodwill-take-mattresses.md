@@ -38,9 +38,10 @@ This is a sample of the pages we could read, not every Goodwill. Policies change
 
 ## If Goodwill says no
 
-1. **Buying a new mattress?** Have the seller take the old one. Several brands include removal with delivery; see our [comparison of mattress companies that remove your old mattress](/haul-away/mattress-companies-that-remove-old-mattress/).
-2. **In California, Connecticut, Oregon or Rhode Island?** Use the state program's free drop-off sites. In California and Oregon, "All mattresses and box springs, regardless of their condition or when they were purchased can be dropped off at a participating location"; in Connecticut and Rhode Island they must be "in recyclable condition" ([Bye Bye Mattress FAQ](https://byebyemattress.com/faq/)). Fees and details are in our [state programs section](/haul-away/mattress-companies-that-remove-old-mattress/#state-programs). Californians: see our [California mattress recycling guide](/states/california-mattress-recycling/).
-3. **Everywhere else:** check your city's bulky-item pickup or transfer station, or book a paid hauler. Start from the [MattressDrop home page](/) for the options in order of cost.
+1. **Try the Salvation Army.** Its rules also vary by store, but some local Salvation Armys accept clean, gently used mattresses; see [does the Salvation Army take mattresses?](/donate/does-salvation-army-take-mattresses/)
+2. **Buying a new mattress?** Have the seller take the old one. Several brands include removal with delivery; see our [comparison of mattress companies that remove your old mattress](/haul-away/mattress-companies-that-remove-old-mattress/).
+3. **In California, Connecticut, Oregon or Rhode Island?** Use the state program's free drop-off sites. In California and Oregon, "All mattresses and box springs, regardless of their condition or when they were purchased can be dropped off at a participating location"; in Connecticut and Rhode Island they must be "in recyclable condition" ([Bye Bye Mattress FAQ](https://byebyemattress.com/faq/)). Fees and details are in our [state programs section](/haul-away/mattress-companies-that-remove-old-mattress/#state-programs). Californians: see our [California mattress recycling guide](/states/california-mattress-recycling/).
+4. **Everywhere else:** check your city's bulky-item pickup or transfer station, or book a paid hauler. Start from the [MattressDrop home page](/) for the options in order of cost.
 
 More donation guides are in the [donate section](/donate/).
 

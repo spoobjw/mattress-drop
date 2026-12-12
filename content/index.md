@@ -13,7 +13,7 @@ Getting rid of an old mattress is harder than it should be. Regular trash often 
 2. **In California, Connecticut, Oregon or Rhode Island?** Your state has a mattress recycling program run by the [Mattress Recycling Council](https://mattressrecyclingcouncil.org/programs/), with free drop-off sites through [Bye Bye Mattress](https://byebyemattress.com/). [See fees and drop-off rules](/haul-away/mattress-companies-that-remove-old-mattress/#state-programs), or read our [California mattress recycling guide](/states/california-mattress-recycling/).
 3. **In Massachusetts?** Mattresses have been banned from disposal since November 1, 2022, so they must be recycled ([Mass.gov](https://www.mass.gov/guides/mattress-recycling)).
 4. **Everywhere else:** check your city's bulky-item pickup or transfer station. City-by-city guides are coming next.
-5. **Hoping to donate it?** Most charities refuse used mattresses; see [does Goodwill take mattresses?](/donate/does-goodwill-take-mattresses/)
+5. **Hoping to donate it?** Most charities refuse used mattresses, and the answer depends on your local store. Of the local pages we read, 7 of 10 Goodwills and 6 of 11 Salvation Armys say no. See [does Goodwill take mattresses?](/donate/does-goodwill-take-mattresses/) and [does the Salvation Army take mattresses?](/donate/does-salvation-army-take-mattresses/)
 
 ## Latest guides
 
