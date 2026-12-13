@@ -70,7 +70,7 @@ California law requires retailers that deliver a new mattress to offer to take b
 
 ## How Costco compares
 
-Costco is one of the cheaper routes when you're buying anyway: haul-away is built into White Glove mattress prices, while Mattress Firm charges [$109.99 for setup and haul-away](/haul-away/does-mattress-firm-take-old-mattress/) outside California and Nectar's White Glove is $199. Saatva and Tempur-Pedic also include removal with delivery ([full comparison with sources](/haul-away/mattress-companies-that-remove-old-mattress/)).
+Costco is one of the cheaper routes when you're buying anyway: haul-away is built into White Glove mattress prices, while Mattress Firm charges [$109.99 for setup and haul-away](/haul-away/does-mattress-firm-take-old-mattress/) outside California and Nectar's White Glove is $199. [Sam's Club](/haul-away/does-sams-club-haul-away-old-mattress/) works similarly (White Glove only) but sells a flat $99.99 Angi haul-away for boxed beds. Saatva and Tempur-Pedic also include removal with delivery ([full comparison with sources](/haul-away/mattress-companies-that-remove-old-mattress/)).
 
 ## If Costco can't take it {#other-options}
 

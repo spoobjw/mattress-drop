@@ -1,13 +1,13 @@
 ---
 title: Which Mattress Companies Remove Your Old Mattress? (2026)
-description: Old-mattress removal at Saatva, Tempur-Pedic, Casper, Purple, Nectar, Avocado, Sleep Number, Costco and Mattress Firm: cost and conditions, sourced.
+description: Old-mattress removal at Saatva, Tempur-Pedic, Casper, Purple, Nectar, Avocado, Sleep Number, Costco, Sam's Club, Mattress Firm: cost and conditions, sourced.
 path: /haul-away/mattress-companies-that-remove-old-mattress/
 type: article
 hub: haul-away
 published: 2026-12-07
 last_checked: 2026-12-07
 ---
-**Short answer:** Saatva and Tempur-Pedic include old-mattress removal with their standard delivery at no extra charge. Purple includes it with its Rejuvenate line. Casper, Nectar, Avocado and Purple's other lines charge for in-home delivery with removal ($30 to $249 depending on the brand and option). Costco includes it with White Glove mattress delivery, and Sleep Number with some delivery options. Mattress Firm charges $109.99 for setup with haul-away, free only for California deliveries. Almost every company removes **one old mattress per new one** and can refuse a mattress that is stained, wet or infested.
+**Short answer:** Saatva and Tempur-Pedic include old-mattress removal with their standard delivery at no extra charge. Purple includes it with its Rejuvenate line. Casper, Nectar, Avocado and Purple's other lines charge for in-home delivery with removal ($30 to $249 depending on the brand and option). Costco includes it with White Glove mattress delivery, Sam's Club with White Glove delivery on request (free for Plus members on select mattresses; a $99.99 Angi visit otherwise), and Sleep Number with some delivery options. Mattress Firm charges $109.99 for setup with haul-away, free only for California deliveries. Almost every company removes **one old mattress per new one** and can refuse a mattress that is stained, wet or infested.
 
 <div class="notice">We read each company's own help or delivery page on 2026-12-07. Prices and availability change and can depend on your ZIP code, so confirm at checkout. This page contains no affiliate links.</div>
 
@@ -23,6 +23,7 @@ last_checked: 2026-12-07
 | [Avocado](#avocado) | Yes, with In-Home Delivery & Setup | Delivery from $249, removal adds $30; removal included in CA, NH, RI | Not available with standard or curbside shipping |
 | [Sleep Number](#sleep-number) | Yes | Included with Ultimate delivery; optional add-on with Doorstep and Premium | Add-on price not listed on the page we read |
 | [Costco](#costco) | In select areas ("Haul Away") | Included with White Glove mattresses; boxed (doorstep) mattresses need a setup upgrade, fee quoted at checkout; on request in California | One-for-one, like item; must be ready at delivery; no contaminated items |
+| [Sam's Club](#sams-club) | Yes, with White Glove mattress delivery, on request | Free for Plus members on select mattresses bought online; otherwise a separate $99.99 Angi haul-away service | Ask when the carrier schedules; biohazard mattresses refused |
 | [Mattress Firm](#mattress-firm) | Free in California; paid elsewhere | $109.99 Setup and Haul Away ($159.99 with adjustable base); free for California deliveries | One-for-one; not with FedEx/UPS shipping; California form: within 30 days, adult present |
 
 ## Company by company
@@ -62,6 +63,10 @@ Sleep Number's delivery table lists mattress disposal as **included** with Ultim
 
 Costco's Haul Away is "available in select areas" and covers boxed and innerspring mattresses (and appliances) on a "one-for-one, like item, basis." The old item must be ready at delivery, and contaminated or infested items are not eligible. Source: [Costco customer service](https://customerservice.costco.com/app/answers/answer_view/a_id/1018687/~/what-is-haul-away%3F). Product pages we read on 2026-12-10 show it depends on delivery type: White Glove mattresses say "Haul away of an old mattress and foundation is included" ([example](https://www.costco.com/p/-/kirkland-signature-by-stearns-foster-14-tight-top-lakeridge-mattress/4000414778)), while boxed mattresses delivered to the doorstep include haul-away only with a setup upgrade "quoted at checkout" (in California, on request without it) ([example](https://www.costco.com/p/-/novaform-14-comfortgrande-advanced-gel-memory-foam-mattress/4000222494)). Full rules: [does Costco haul away your old mattress?](/haul-away/does-costco-take-old-mattress/)
 
+### Sam's Club {#sams-club}
+
+Sam's Club's mattress White Glove delivery is "included at no extra cost when you purchase select flat mattresses or mattress sets online as a Plus Member," and "Used bedding will be moved to another location within the premises or removed/hauled away from the premises, upon your request." Mattresses without White Glove ship by standard delivery or in a box, with no removal; for those Sam's Club sells a $99.99 Mattress Haul Away Service performed by Angi as a separate appointment. Sources: [Sam's Club help center](https://help.samsclub.com/app/answers/detail/a_id/2045/~/white-glove-delivery-services), [haul-away service page](https://www.samsclub.com/ip/Mattress-Haul-Away-Service/13691407279). Details: [Does Sam's Club haul away old mattresses?](/haul-away/does-sams-club-haul-away-old-mattress/)
+
 ### Mattress Firm
 
 Mattress Firm's [mattress removal request form](https://www.mattressfirm.com/haulawayrequestform) applies only to deliveries in California: buy a new mattress, foundation or futon for delivery to a California address and you can have a used one picked up from the same address within 30 days at no additional cost. Pickup is one-to-one, unsanitary items are refused, and an adult must be present to sign. Outside California, product pages we read on 2026-12-09 list "Mattress Setup and Haul Away" at $109.99 ($159.99 with adjustable-base setup), with "Removal of old mattress set (equal to the number of pieces purchased)" ([product page](https://www.mattressfirm.com/basic-innerspring-mattress/5637148499.p)); orders shipped by FedEx or UPS don't include haul-away ([delivery FAQ](https://www.mattressfirm.com/track)). Full rules: [does Mattress Firm take your old mattress?](/haul-away/does-mattress-firm-take-old-mattress/)
@@ -94,7 +99,7 @@ Any resident of those four states can drop off at a participating site even if t
 - **Your city:** many cities run bulky-item pickup or accept mattresses at a transfer station; search your city's public works or sanitation page for "bulky" or "mattress." City guides are on our list.
 - **State program sites:** in CA, CT, OR and RI, use the [Bye Bye Mattress](https://byebyemattress.com/) locator.
 - **Paid haulers:** national junk removal companies will pick up a mattress for a fee. Compare quotes; Casper's partner, LoadUp, is one such company.
-- **Donation:** most charities refuse used mattresses, so call before you haul one over. For example, [most local Goodwills we checked do not take mattresses](/donate/does-goodwill-take-mattresses/).
+- **Donation:** most charities refuse used mattresses, so call before you haul one over. For example, [7 of 10 local Goodwills we checked do not take mattresses](/donate/does-goodwill-take-mattresses/), and [6 of 11 Salvation Army locations](/donate/does-salvation-army-take-mattresses/) say no.
 
 ## How we checked
 
