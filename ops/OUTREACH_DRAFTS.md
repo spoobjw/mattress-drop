@@ -26,3 +26,16 @@ Hello LoadUp partnerships team, I run MattressDrop (https://spoobjw.github.io/ma
 Where: https://www.nectarsleep.com/l/affiliates -> Join Now (Impact). Impact signup needs Brian's legal name, address and tax info.
 Application "promotional methods" text:
 MattressDrop (https://spoobjw.github.io/mattress-drop/) is an independent guide to old-mattress disposal and retailer haul-away. Our comparison page cites Nectar's White Glove Delivery terms (removal included, $199 for up to two items) directly from nectarsleep.com. We publish sourced, dated comparison and how-to content; affiliate links are disclosed and marked rel="sponsored"; no paid search on brand terms; no coupon-site tactics.
+
+## 4. Saatva follow-up (email, reply in thread 65161ff4-0c1b-40cd-b264-3b1c144f7474) — DRAFT 2026-12-14, NOT SENT
+To: affsaatva@gmail.com
+Subject: Re: Publisher inquiry: MattressDrop (old-mattress removal guide)
+
+Hi Saatva affiliate team,
+
+Just following up on my note from December 7 about MattressDrop (https://spoobjw.github.io/mattress-drop/). Could you share the current commission and cookie terms for content publishers, and any rules on how removal and white-glove delivery should be described? If it's simpler, I'm happy to apply through Awin directly and go from there.
+
+Thanks,
+Brian Witherspoon
+MattressDrop | mattressdrop@agentmail.to
+
