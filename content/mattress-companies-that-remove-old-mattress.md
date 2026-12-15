@@ -92,7 +92,7 @@ Four states have mattress recycling laws with programs run by the industry's non
 
 Any resident of those four states can drop off at a participating site even if they never paid the fee. California and Oregon sites take mattresses and box springs in any condition; Connecticut and Rhode Island take units "in recyclable condition" ([Bye Bye Mattress FAQ](https://byebyemattress.com/faq/)). This is also why several brands treat California differently: Purple arranges removal "in accordance with state law," Avocado includes removal free in California, and Mattress Firm's free form is California-only. California's rules are explained in our [California mattress recycling guide](/states/california-mattress-recycling/).
 
-**Massachusetts** is different: there is no fee program, but since November 1, 2022, "Mattresses are banned from disposal or transport for disposal" in the state ([Mass.gov](https://www.mass.gov/guides/mattress-recycling)), so retailer haul-away or a municipal recycling program is the normal route.
+**Massachusetts** is different: there is no fee program, but since November 1, 2022, "Mattresses are banned from disposal or transport for disposal" in the state ([Mass.gov](https://www.mass.gov/guides/mattress-recycling)), so retailer haul-away or a municipal recycling program is the normal route. Town fees and the contaminated-mattress exemption are in our [Massachusetts mattress ban guide](/states/massachusetts-mattress-ban/).
 
 ## If the store won't take your old mattress
 
