@@ -16,6 +16,10 @@
       "path": "/donate/"
     },
     {
+      "label": "States",
+      "path": "/states/"
+    },
+    {
       "label": "About",
       "path": "/about/"
     }

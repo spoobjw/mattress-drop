@@ -3,7 +3,7 @@ title: MattressDrop: where your old mattress can go
 description: Retailer haul-away rules, state mattress recycling programs and city pickup options for an old mattress, each checked against the official source.
 path: /
 type: home
-last_checked: 2026-12-07
+last_checked: 2026-12-14
 ---
 Getting rid of an old mattress is harder than it should be. Regular trash often won't take it, most charities refuse used mattresses, and every city, state and retailer has different rules. MattressDrop collects those rules in one place and links every claim to the company's or agency's own page.
 
@@ -11,7 +11,7 @@ Getting rid of an old mattress is harder than it should be. Regular trash often 
 
 1. **Buying a new mattress?** Ask the seller to haul the old one away. Several brands include removal free with in-home delivery; others charge $30 to $249. [Compare retailer haul-away](/haul-away/mattress-companies-that-remove-old-mattress/).
 2. **In California, Connecticut, Oregon or Rhode Island?** Your state has a mattress recycling program run by the [Mattress Recycling Council](https://mattressrecyclingcouncil.org/programs/), with free drop-off sites through [Bye Bye Mattress](https://byebyemattress.com/). [See fees and drop-off rules](/haul-away/mattress-companies-that-remove-old-mattress/#state-programs), or read our [California mattress recycling guide](/states/california-mattress-recycling/).
-3. **In Massachusetts?** Mattresses have been banned from disposal since November 1, 2022, so they must be recycled ([Mass.gov](https://www.mass.gov/guides/mattress-recycling)).
+3. **In Massachusetts?** Mattresses have been banned from disposal since November 1, 2022 ([Mass.gov](https://www.mass.gov/guides/mattress-recycling)), so a recyclable mattress can't go in the trash; MassDEP exempts mattresses "contaminated with mold, bodily fluids, insects, oil, or hazardous substances." Most towns collect by appointment, some for a fee; see the [Massachusetts mattress ban guide](/states/massachusetts-mattress-ban/).
 4. **Everywhere else:** check your city's bulky-item pickup or transfer station. In Denver, the city picks up bagged mattresses every 9 weeks; see [how to get rid of a mattress in Denver](/cities/denver-mattress-disposal/). More [city guides](/cities/) are on the way.
 5. **Hoping to donate it?** Most charities refuse used mattresses, and the answer depends on your local store. Of the local pages we read, 7 of 10 Goodwills and 6 of 11 Salvation Armys say no. See [does Goodwill take mattresses?](/donate/does-goodwill-take-mattresses/) and [does the Salvation Army take mattresses?](/donate/does-salvation-army-take-mattresses/)
 

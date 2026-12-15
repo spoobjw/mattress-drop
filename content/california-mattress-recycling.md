@@ -84,7 +84,7 @@ Sources: [LA Sanitation bulky item pickup](https://sanitation.lacity.gov/service
 3. **Have a car or truck?** Take it to a Bye Bye Mattress site or a collection event.
 4. **Mattress still in good shape?** A few charities take them, but most refuse; see [does Goodwill take mattresses?](/donate/does-goodwill-take-mattresses/) (Goodwill of Silicon Valley runs a mattress recycling drop-off).
 
-Outside California? Start from the [MattressDrop home page](/). More state guides are in the [states section](/states/).
+Outside California? Start from the [MattressDrop home page](/). More state guides are in the [states section](/states/), including [Massachusetts, which bans mattresses from the trash](/states/massachusetts-mattress-ban/) instead of running a recycling program.
 
 ## How we checked
 
