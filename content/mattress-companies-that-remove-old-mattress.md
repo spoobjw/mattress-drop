@@ -7,7 +7,7 @@ hub: haul-away
 published: 2026-12-07
 last_checked: 2026-12-07
 ---
-**Short answer:** Saatva and Tempur-Pedic include old-mattress removal with their standard delivery at no extra charge. Purple includes it with its Rejuvenate line. Casper, Nectar, Avocado and Purple's other lines charge for in-home delivery with removal ($30 to $249 depending on the brand and option). Costco includes it with White Glove mattress delivery, Sam's Club with White Glove delivery on request (free for Plus members on select mattresses; a $99.99 Angi visit otherwise), and Sleep Number with some delivery options. Mattress Firm charges $109.99 for setup with haul-away, free only for California deliveries. IKEA charges $30 when you buy in a store with in-home delivery (not online), free in California, Connecticut, Oregon and Rhode Island. Almost every company removes **one old mattress per new one** and can refuse a mattress that is stained, wet or infested.
+**Short answer:** Saatva and Tempur-Pedic include old-mattress removal with their standard delivery at no extra charge. Purple includes it with its Rejuvenate line. Casper, Nectar, Avocado and Purple's other lines charge for in-home delivery with removal ($30 to $249 depending on the brand and option). Costco includes it with White Glove mattress delivery, Sam's Club with White Glove delivery on request (free for Plus members on select mattresses; a $99.99 Angi visit otherwise), and Sleep Number with some delivery options. Mattress Firm charges $109.99 for setup with haul-away, free only for California deliveries. IKEA charges $30 when you buy in a store with in-home delivery (not online), free in California, Connecticut, Oregon and Rhode Island. Amazon removes one only if you pick a delivery service that includes haul-away at checkout (free in California on mattresses sold by Amazon.com). Almost every company removes **one old mattress per new one** and can refuse a mattress that is stained, wet or infested.
 
 <div class="notice">We read each company's own help or delivery page on 2026-12-07. Prices and availability change and can depend on your ZIP code, so confirm at checkout. This page contains no affiliate links.</div>
 
@@ -24,6 +24,7 @@ last_checked: 2026-12-07
 | [Sleep Number](#sleep-number) | Yes | Included with Ultimate delivery; optional add-on with Doorstep and Premium | Add-on price not listed on the page we read |
 | [Costco](#costco) | In select areas ("Haul Away") | Included with White Glove mattresses; boxed (doorstep) mattresses need a setup upgrade, fee quoted at checkout; on request in California | One-for-one, like item; must be ready at delivery; no contaminated items |
 | [Sam's Club](#sams-club) | Yes, with White Glove mattress delivery, on request | Free for Plus members on select mattresses bought online; otherwise a separate $99.99 Angi haul-away service | Ask when the carrier schedules; biohazard mattresses refused |
+| [Amazon](#amazon) | Only if the delivery service you pick includes haul-away | Not shown on its help pages or the listings we read; free in California on mattresses sold by Amazon.com | Not included unless the service name says so; one old item of the same type; under 300 lbs.; third-party sellers differ |
 | [IKEA](#ikea) | Yes, with in-home delivery, when you buy in a store | $30 ("starting at"); free in CA, CT, OR, RI | Not for online purchases outside those four states; select ZIP codes; may not be the same day as delivery |
 | [Mattress Firm](#mattress-firm) | Free in California; paid elsewhere | $109.99 Setup and Haul Away ($159.99 with adjustable base); free for California deliveries | One-for-one; not with FedEx/UPS shipping; California form: within 30 days, adult present |
 
@@ -71,6 +72,10 @@ Sam's Club's mattress White Glove delivery is "included at no extra cost when yo
 ### IKEA
 
 IKEA's US removal page says mattress removal "is available in-store starting at $30 when you purchase a mattress or box spring with in-home delivery in select markets" and "is currently not available with purchases made online." In California, Connecticut, Oregon and Rhode Island removal is free with delivery, in-store or online, and the $30 fee "does not apply." IKEA's Buyback & Resell program does not accept mattresses, so there's no store drop-off. Sources: [IKEA Removal Services](https://www.ikea.com/us/en/customer-service/services/removal/), [IKEA recycling fee FAQ](https://www.ikea.com/us/en/customer-service/knowledge/articles/32fc8636-4e6c-4gd6-9056-e7g704477c63.html) (read 2026-12-15). Full rules: [Does IKEA take your old mattress?](/haul-away/does-ikea-take-old-mattress/)
+
+### Amazon
+
+Amazon removes an old mattress only when you select a delivery service "that includes a haul-away portion"; otherwise haul-away is not included unless "explicitly specified in the name or description of the service you selected." Eligible listings show "Haul Away & Unpack available" but no price ("Additional fees may apply"). In California, Amazon offers pickup of one old mattress or box spring "at no additional cost" with each mattress or box spring "sold by Amazon.com." Sources: [Amazon heavy and bulky items help](https://www.amazon.com/gp/help/customer/display.html?nodeId=G3VQVSAQKVJPDNSE), [Amazon Basics listing](https://www.amazon.com/dp/B07R1DQL6Q) (read 2026-12-16). Full rules: [Does Amazon haul away your old mattress?](/haul-away/does-amazon-haul-away-old-mattress/)
 
 ### Mattress Firm
 
