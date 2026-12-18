@@ -94,7 +94,7 @@ MassDEP suggests you "Donate mattresses that are in good condition" ([MassDEP](h
 3. **Big building, over the limit, or no town program?** Hire a mattress recycler.
 4. **Soiled or bed bugs?** Check your town's instructions first; MassDEP treats contaminated mattresses as trash, but towns set bagging and scheduling rules.
 
-More state guides are in the [states section](/states/); start from the [MattressDrop home page](/) for other options.
+More state guides are in the [states section](/states/), including neighboring [Connecticut's Bye Bye Mattress recycling program](/states/connecticut-mattress-recycling/); start from the [MattressDrop home page](/) for other options.
 
 ## How we checked
 

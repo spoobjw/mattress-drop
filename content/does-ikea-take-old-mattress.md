@@ -57,7 +57,7 @@ IKEA's own pages don't agree on the fee amounts. Its [recycling fee FAQ](https:/
 | Oregon | $22.50 | $22.50 | $22.50 since Jan. 1, 2025 |
 | Rhode Island | $22.50 | $20.50 | $22.50 since Jan. 1, 2026 |
 
-The fee applies to each mattress and box spring sold. You can also skip the retailer: Bye Bye Mattress lists free drop-off sites in all four states (details in our [California guide](/states/california-mattress-recycling/)).
+The fee applies to each mattress and box spring sold. You can also skip the retailer: Bye Bye Mattress lists free drop-off sites in all four states (details in our [California](/states/california-mattress-recycling/) and [Connecticut](/states/connecticut-mattress-recycling/) guides).
 
 ## What IKEA won't take
 
