@@ -84,7 +84,7 @@ Sources: [LA Sanitation bulky item pickup](https://sanitation.lacity.gov/service
 3. **Have a car or truck?** Take it to a Bye Bye Mattress site or a collection event.
 4. **Mattress still in good shape?** A few charities take them, but most refuse; see [does Goodwill take mattresses?](/donate/does-goodwill-take-mattresses/) (Goodwill of Silicon Valley runs a mattress recycling drop-off).
 
-Outside California? Start from the [MattressDrop home page](/). More state guides are in the [states section](/states/), including [Connecticut's Bye Bye Mattress program](/states/connecticut-mattress-recycling/) (which accepts crib mattresses and has no retailer take-back law) and [Massachusetts, which bans mattresses from the trash](/states/massachusetts-mattress-ban/) instead of running a recycling program.
+Outside California? Start from the [MattressDrop home page](/). More state guides are in the [states section](/states/), including [Oregon's Bye Bye Mattress program](/states/oregon-mattress-recycling/) ($22.50 fee, no retailer take-back law), [Connecticut's program](/states/connecticut-mattress-recycling/) (which accepts crib mattresses) and [Massachusetts, which bans mattresses from the trash](/states/massachusetts-mattress-ban/) instead of running a recycling program.
 
 ## How we checked
 
