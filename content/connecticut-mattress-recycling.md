@@ -106,7 +106,7 @@ CT DEEP notes that individuals "can legally donate these materials (though they 
 2. **No vehicle?** Check if your town offers free bulky pickup by appointment (like Hartford or Norwalk's 4th Taxing District), or ask the retailer delivering your new bed ([compare retailer haul-away](/haul-away/mattress-companies-that-remove-old-mattress/)).
 3. **Wet, heavily soiled, or bed-bug infested?** Call your town's public works department first; free recycling sites can turn it away, and CT DEEP advises bagging or marking/defacing infested mattresses so nobody reuses them.
 
-Compare other state programs in the [states section](/states/), including [California](/states/california-mattress-recycling/) (which mandates retailer take-back), [Oregon](/states/oregon-mattress-recycling/) ($22.50 fee, excludes crib mattresses and futons) and neighboring [Massachusetts](/states/massachusetts-mattress-ban/) (which bans mattresses from the trash). Or start from the [MattressDrop home page](/).
+Compare other state programs in the [states section](/states/), including [California](/states/california-mattress-recycling/) (which mandates retailer take-back), [Oregon](/states/oregon-mattress-recycling/) ($22.50 fee, excludes crib mattresses and futons), neighboring [Rhode Island](/states/rhode-island-mattress-recycling/) ($22.50 fee, RIRRC and Tough Stuff free drop-off) and [Massachusetts](/states/massachusetts-mattress-ban/) (which bans mattresses from the trash). Or start from the [MattressDrop home page](/).
 
 ## How we checked
 
