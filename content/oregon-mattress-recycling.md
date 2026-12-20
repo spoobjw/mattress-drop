@@ -100,7 +100,7 @@ If your mattress is clean and gently used, donating keeps it in use instead of s
 2. **No vehicle?** In Portland (1–4 unit homes), city-regulated bulky pickup is $32–$47 total through your garbage hauler; in Eugene–Springfield, SVdP picks up two units for $50; or check whether your retailer includes haul-away when delivering a new bed ([compare retailer haul-away](/haul-away/mattress-companies-that-remove-old-mattress/)).
 3. **Have a crib mattress, futon, or soaked/infested mattress?** Don't assume a Bye Bye Mattress site will take it — crib mattresses and futons are excluded statewide, and transfer stations like Deschutes County's refuse wet, moldy, or bed-bug units. Call your local transfer station or garbage hauler first for garbage disposal rates.
 
-Compare other state programs in the [states section](/states/), including [California](/states/california-mattress-recycling/) (which mandates retailer take-back and accepts futons), [Connecticut](/states/connecticut-mattress-recycling/) (which accepts crib mattresses), and [Massachusetts](/states/massachusetts-mattress-ban/) (which bans mattresses from the trash). Or start from the [MattressDrop home page](/).
+Compare other state programs in the [states section](/states/), including [California](/states/california-mattress-recycling/) (which mandates retailer take-back and accepts futons), [Connecticut](/states/connecticut-mattress-recycling/) (which accepts crib mattresses), [Rhode Island](/states/rhode-island-mattress-recycling/) ($22.50 fee, excludes crib mattresses and futons), and [Massachusetts](/states/massachusetts-mattress-ban/) (which bans mattresses from the trash). Or start from the [MattressDrop home page](/).
 
 ## How we checked
 
