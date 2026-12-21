@@ -106,7 +106,7 @@ Any resident of those four states can drop off at a participating site even if t
 
 ## If the store won't take your old mattress
 
-- **Your city:** many cities run bulky-item pickup or accept mattresses at a transfer station; search your city's public works or sanitation page for "bulky" or "mattress." See, for example, our [Denver mattress disposal guide](/cities/denver-mattress-disposal/).
+- **Your city:** many cities run bulky-item pickup or accept mattresses at a transfer station; search your city's public works or sanitation page for "bulky" or "mattress." See, for example, our [Denver mattress disposal guide](/cities/denver-mattress-disposal/) or our [Houston heavy trash mattress guide](/cities/houston-mattress-disposal/).
 - **State program sites:** in CA, CT, OR and RI, use the [Bye Bye Mattress](https://byebyemattress.com/) locator.
 - **Paid haulers:** national junk removal companies will pick up a mattress for a fee. Compare quotes; Casper's partner, LoadUp, is one such company.
 - **Donation:** most charities refuse used mattresses, so call before you haul one over. For example, [7 of 10 local Goodwills we checked do not take mattresses](/donate/does-goodwill-take-mattresses/), and [6 of 11 Salvation Army locations](/donate/does-salvation-army-take-mattresses/) say no.
