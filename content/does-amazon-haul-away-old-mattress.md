@@ -84,7 +84,7 @@ Amazon works like [Costco](/haul-away/does-costco-take-old-mattress/) and [Sam's
 
 ## If Amazon can't take it
 
-- **Your city:** many cities run bulky-item pickup or a drop-off site. Denver, for example, collects mattresses through [Large Item Pickup](/cities/denver-mattress-disposal/), and Houston collects them with [heavy trash](/cities/houston-mattress-disposal/) in even-numbered months.
+- **Your city:** many cities run bulky-item pickup or a drop-off site. Denver, for example, collects mattresses through [Large Item Pickup](/cities/denver-mattress-disposal/), Houston collects them with [heavy trash](/cities/houston-mattress-disposal/) in even-numbered months, and Philadelphia takes bagged mattresses with [weekly trash pickup](/cities/philadelphia-mattress-disposal/).
 - **California, Connecticut, Oregon or Rhode Island:** use the [Bye Bye Mattress](https://byebyemattress.com/) drop-off locator.
 - **Massachusetts:** mattresses can't go in the trash; see our [Massachusetts mattress ban guide](/states/massachusetts-mattress-ban/).
 - **Still in good shape:** [7 of 10 Goodwills](/donate/does-goodwill-take-mattresses/) and [6 of 11 Salvation Army locations](/donate/does-salvation-army-take-mattresses/) we checked say no to mattresses, so call first.
