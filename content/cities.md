@@ -3,7 +3,7 @@ title: City mattress disposal guides: pickup rules, drop-off and fees
 description: City-by-city guides to getting rid of an old mattress: bulky-item pickup schedules, bagging rules, drop-off sites and fees, quoted from official pages.
 path: /cities/
 type: hub
-last_checked: 2026-12-13
+last_checked: 2026-12-22
 ---
 Outside the four states with mattress recycling programs, what happens to an old mattress usually depends on your city: whether it picks up bulky items, how often, whether the mattress has to be bagged, and where you can drop one off. These guides quote each city's own pages and link to them.
 
