@@ -3,13 +3,13 @@ title: MattressDrop: where your old mattress can go
 description: Retailer haul-away rules, state mattress recycling programs and city pickup options for an old mattress, each checked against the official source.
 path: /
 type: home
-last_checked: 2026-12-22
+last_checked: 2026-12-23
 ---
 Getting rid of an old mattress is harder than it should be. Regular trash often won't take it, most charities refuse used mattresses, and every city, state and retailer has different rules. MattressDrop collects those rules in one place and links every claim to the company's or agency's own page.
 
 ## Start here: the cheapest route you qualify for
 
-1. **Buying a new mattress?** Ask the seller to haul the old one away. Several brands include removal free with in-home delivery; others charge $30 to $249. [Compare retailer haul-away](/haul-away/mattress-companies-that-remove-old-mattress/).
+1. **Buying a new mattress?** Ask the seller to haul the old one away. Several brands include removal free with in-home delivery; others charge $30 to $249. [Compare retailer haul-away](/haul-away/mattress-companies-that-remove-old-mattress/), or check [how much mattress removal costs](/haul-away/mattress-removal-cost/) across cities, stores and junk haulers.
 2. **In California, Connecticut, Oregon or Rhode Island?** Your state has a mattress recycling program run by the [Mattress Recycling Council](https://mattressrecyclingcouncil.org/programs/), with free drop-off sites through [Bye Bye Mattress](https://byebyemattress.com/). [See fees and drop-off rules](/haul-away/mattress-companies-that-remove-old-mattress/#state-programs), or read our [California](/states/california-mattress-recycling/), [Connecticut](/states/connecticut-mattress-recycling/), [Oregon](/states/oregon-mattress-recycling/) and [Rhode Island](/states/rhode-island-mattress-recycling/) guides.
 3. **In Massachusetts?** Mattresses have been banned from disposal since November 1, 2022 ([Mass.gov](https://www.mass.gov/guides/mattress-recycling)), so a recyclable mattress can't go in the trash; MassDEP exempts mattresses "contaminated with mold, bodily fluids, insects, oil, or hazardous substances." Most towns collect by appointment, some for a fee; see the [Massachusetts mattress ban guide](/states/massachusetts-mattress-ban/).
 4. **Everywhere else:** check your city's bulky-item pickup or transfer station. In Denver, the city picks up bagged mattresses every 9 weeks; see [how to get rid of a mattress in Denver](/cities/denver-mattress-disposal/). In Houston, mattresses go out with heavy trash in even-numbered months; see [how to get rid of a mattress in Houston](/cities/houston-mattress-disposal/). In Philadelphia, mattresses and box springs must be bagged and sealed in plastic mattress bags for weekly trash pickup; see [Philadelphia's mattress bag rule](/cities/philadelphia-mattress-disposal/). In New York City, DSNY picks up plastic-bagged mattresses on your trash-only day with no appointment; see [NYC mattress disposal rules](/cities/new-york-city-mattress-disposal/). More [city guides](/cities/) are on the way.
