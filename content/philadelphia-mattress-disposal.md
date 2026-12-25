@@ -32,7 +32,7 @@ The [Bulk Collection site](https://bulkcollection.phila.gov/) says the same thin
 **Details the city pages don't spell out:**
 
 - **Queen mattress plus box spring:** because box springs are named alongside mattresses, the safe reading is that each needs its own sealed plastic mattress bag, and that the two together use up the two-item weekly limit. The pages don't say in so many words whether a mattress and its box spring count as one item or two (**unverified**).
-- **Type of bag:** the rules say "plastic mattress bags" and "sealed," but don't describe thickness or size. Where to buy one isn't covered here.
+- **Type of bag:** the rules say "plastic mattress bags" and "sealed," but don't describe thickness or size. See our [mattress bag guide for bulk pickup](/guides/how-to-bag-a-mattress-for-pickup/) for verified sizes, pillow-top depth, prices and sealing steps.
 - **Bed bugs:** none of the city pages we read mention bed bugs or labeling (**unverified**).
 
 **Fines:** the Bulk Collection site says unwrapped mattresses "are subject to fines" but gives no amount. The Streets regulations set a general penalty for any violation of the regulations: "a fine of not less than one hundred dollars ($100) and not more than three hundred dollars ($300), and each day a violation continues or is permitted to continue shall constitute a separate violation." They also let someone who gets a notice settle for "$50.00" if paid "Within ten (10) days of receiving the notice of violation" ([Regulations of the Department of Streets](https://www.phila.gov/media/20240307174251/department-of-streets-regulations-20240227.pdf)). That penalty section covers the regulations generally; it doesn't name mattresses.
