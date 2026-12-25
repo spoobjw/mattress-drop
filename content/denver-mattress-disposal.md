@@ -29,7 +29,7 @@ Denver's trash service has four schedules: "Trash: weekly," "Compost: weekly," "
 
 **The rules for a mattress** (all quoted from the [Large Item Pickup page](https://www.denvergov.org/My-Property/Recycle-Compost-Trash/Large-Item-Pickup) unless noted):
 
-- **Bag it:** mattresses and box springs are accepted but "must be bagged and wrapped." The page doesn't say what kind of bag or wrap counts. A sealed plastic mattress bag is the safe reading, but the exact standard is **unverified**.
+- **Bag it:** mattresses and box springs are accepted but "must be bagged and wrapped." The page doesn't say what kind of bag or wrap counts. A sealed plastic mattress bag is the safe reading, but the exact standard is **unverified**. See our [mattress bag guide for bulk pickup](/guides/how-to-bag-a-mattress-for-pickup/) for verified bag sizes, prices and sealing steps.
 - **Limit:** "A maximum of 5 large items (such as furniture) and up to 10 bags will be collected from each service address." The page doesn't say whether a mattress and its box spring count as one item or two (**unverified**). If you have a full set plus furniture, assume they count separately.
 - **Timing:** "Have all items out by 6 a.m. on your normal collection day."
 - **Placement:** "Make sure the items are visible and placed at least 2 feet away from your regular carts, cars, poles and other obstructions." Denver's trash rules add that for manual collection, large items "must be placed no more than five (5) feet from the curb or edge of alley" ([Rules and Regulations, effective January 9, 2025](https://www.denvergov.org/files/assets/public/v/3/denver-human-services/documents/rules-regulations-trash-recycle-compost-2025.pdf)).
