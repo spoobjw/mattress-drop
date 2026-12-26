@@ -20,6 +20,10 @@
       "path": "/states/"
     },
     {
+      "label": "Guides",
+      "path": "/guides/"
+    },
+    {
       "label": "About",
       "path": "/about/"
     }
