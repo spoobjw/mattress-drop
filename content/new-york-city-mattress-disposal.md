@@ -63,7 +63,7 @@ Bed frames follow a different day rule depending on what they're made of. Per [M
 
 "If the bed frame is in pieces, securely tie together in bundles no larger than 2 x 4 feet before placing on the curb" ([NYC311](https://portal.311.nyc.gov/article/?kanumber=KA-02378)).
 
-**Bed bugs:** sealing mattresses and box springs in plastic is required specifically "to prevent the spread of bed bugs." For bed frames and other bulk items, [NYC311](https://portal.311.nyc.gov/article/?kanumber=KA-02378) adds: "If the bed frames are infested with bed bugs, you must put a sign on them that says they have bed bugs. This will let people know not to take the items from the trash."
+**Bed bugs:** sealing mattresses and box springs in plastic is required specifically "to prevent the spread of bed bugs." For bed frames and other bulk items, [NYC311](https://portal.311.nyc.gov/article/?kanumber=KA-02378) adds: "If the bed frames are infested with bed bugs, you must put a sign on them that says they have bed bugs. This will let people know not to take the items from the trash." For EPA guidance and rules across other cities, state programs, and haulers, see [how to dispose of a mattress with bed bugs](/guides/bed-bug-mattress-disposal/).
 
 ## Can you drop off a mattress at a DSNY site? {#drop-off}
 

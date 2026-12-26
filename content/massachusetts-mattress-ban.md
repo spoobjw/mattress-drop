@@ -45,7 +45,7 @@ MassDEP also warns that contamination can't be manufactured: "it is not acceptab
 
 Under the state recycling contract, these should not be sent for recycling: "Excessively torn, punctured, soiled or moldy items," "Twisted or crushed mattresses or broken box springs," "Wet or frozen mattresses or box springs," and "Mattresses or box springs infested with bed bugs or other pests" (FAQ #7).
 
-**What that means for you:** towns handle these differently, so check before you put it out. Boston says to "Bag and fully seal mattresses that are soiled, dirty or have bed bugs, or they won't be collected." Somerville says to "contact 311 for special instructions before purchasing a sticker" if a mattress is soiled or may have bed bugs. (Sources in the [town table](#towns).)
+**What that means for you:** towns handle these differently, so check before you put it out. Boston says to "Bag and fully seal mattresses that are soiled, dirty or have bed bugs, or they won't be collected." Somerville says to "contact 311 for special instructions before purchasing a sticker" if a mattress is soiled or may have bed bugs. (Sources in the [town table](#towns); see also our full guide on [how to dispose of a mattress with bed bugs](/guides/bed-bug-mattress-disposal/).)
 
 ## City and town examples {#towns}
 
