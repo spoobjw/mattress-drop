@@ -20,6 +20,10 @@
       "path": "/states/"
     },
     {
+      "label": "Cities",
+      "path": "/cities/"
+    },
+    {
       "label": "Guides",
       "path": "/guides/"
     },
