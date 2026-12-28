@@ -103,7 +103,7 @@ Check before you haul one anywhere:
 
 - **The Salvation Army:** its national FAQ says that "in general" its stores accept "gently used" items including "Mattresses," but "Because local ordinances, as well as need, vary from location to location, the best way to get more information... is to call 800-SA-TRUCK" ([Salvation Army FAQ](https://satruck.org/faq)). We didn't find a Houston Salvation Army page that states a mattress rule. See [does the Salvation Army take mattresses?](/donate/does-salvation-army-take-mattresses/)
 - **Goodwill Houston:** its [donation page](https://www.goodwillhouston.org/donate/) doesn't mention mattresses, and we couldn't find its donation guidelines tonight, so its rule is **unverified**. Our [Goodwill guide](/donate/does-goodwill-take-mattresses/) notes that Goodwill Houston's page didn't load when we checked on 2026-12-07. Nearby, [Goodwill Beaumont](https://goodwilltxla.org/donate-recycle/) says "We cannot accept mattresses & box springs in Texas."
-- **The Furniture Bank:** it takes mattresses for a fee, as described [above](#recycle), and reuses those "in great condition."
+- **The Furniture Bank:** it takes mattresses for a fee, as described [above](#recycle), and reuses those "in great condition." For furniture banks in other cities, see [where to donate a mattress](/donate/where-to-donate-a-mattress/).
 
 ## How we checked
 
