@@ -71,11 +71,13 @@ Curbside service is set by your city or trash hauler, not the state. Bye Bye Mat
 
 | City | Curbside mattress pickup | How to schedule | Other free option |
 | --- | --- | --- | --- |
-| Los Angeles (LA Sanitation) | "Unlimited curbside service at no additional charge"; mattresses and box springs accepted; collected on your regular trash day | At least one business day before your trash day, online, MyLA311 app, or 1-800-773-2489 | Free monthly drop-off at five district yards, 8:00 AM to 4:30 PM; next 2026 date: Saturday, Dec. 12 |
+| [Los Angeles (LA Sanitation)](/cities/los-angeles-mattress-disposal/) | "Unlimited curbside service at no additional charge"; mattresses and box springs accepted; collected on your regular trash day | At least one business day before your trash day, online, MyLA311 app, or 1-800-773-2489 | Free monthly drop-off at five district yards, 8:00 AM to 4:30 PM; last 2026 event: Saturday, Dec. 12; 2027 dates not yet listed as of Dec. 28, 2026 |
 | San Francisco (Recology) | Two no-charge Bulky Item Collections a year for buildings with 5 units or fewer; one per unit in buildings with 6 or more; up to 10 items per pickup | Schedule with Recology (415.330.1300); attach a sign that reads "RECOLOGY" | District Weekend Cleanup Events |
 | San Diego (City) | None: the City "does not provide bulky item pickup or curbside pick-up services" | n/a | Free drop-off at the Miramar Landfill Mattress Collection Site, 5161 Convoy St., Mon to Fri, 7 a.m. to 3 p.m., no drop-off limit |
 
 Sources: [LA Sanitation bulky item pickup](https://sanitation.lacity.gov/services/schedule-bulky-item-pickup), [Recology San Francisco bulky items](https://www.recology.com/recology-san-francisco/bulky-items/), [City of San Diego mattress recycling](https://www.sandiego.gov/environmental-services/recycling/residential/mattresses). San Diego also notes "Landfill fees may apply if your mattresses are brought in with other waste."
+
+For apartment service, bed-bug instructions and permanent LA-area drop-off sites with hours, see our full guide to [Los Angeles mattress disposal](/cities/los-angeles-mattress-disposal/).
 
 ## Which option to pick
 
