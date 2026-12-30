@@ -3,9 +3,11 @@ title: City mattress disposal guides: pickup rules, drop-off and fees
 description: City-by-city guides to getting rid of an old mattress: bulky-item pickup schedules, bagging rules, drop-off sites and fees, quoted from official pages.
 path: /cities/
 type: hub
-last_checked: 2026-12-24
+last_checked: 2026-12-29
 ---
 Outside the four states with mattress recycling programs, what happens to an old mattress usually depends on your city: whether it picks up bulky items, how often, whether the mattress has to be bagged, and where you can drop one off. These guides quote each city's own pages and link to them.
+
+Live in an apartment and don't have a truck? Rules can change with your building: in Dallas, apartment and condo properties must arrange their own bulky-item service, while residents can still use free city drop-off sites. See [Dallas mattress disposal](/cities/dallas-mattress-disposal/), or compare [paid junk removal prices](/haul-away/mattress-removal-cost/#private-haulers) if you need someone to carry the mattress out.
 
 ## Guides in this section
 

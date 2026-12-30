@@ -11,4 +11,4 @@ If you are buying a new mattress, the store's haul-away service is often the eas
 
 {{pages:haul-away}}
 
-Not buying a new mattress? Compare city pickup fees, state drop-offs and private junk haulers in our [mattress removal cost guide](/haul-away/mattress-removal-cost/), or see all routes on the [home page](/).
+Not buying a new mattress? Compare city pickup fees, state drop-offs and private junk haulers in our [mattress removal cost guide](/haul-away/mattress-removal-cost/), or see all routes on the [home page](/). For local rules, browse our [city mattress disposal guides](/cities/); for example, [Dallas mattress disposal](/cities/dallas-mattress-disposal/) compares free city collection with paid in-home pickup.
