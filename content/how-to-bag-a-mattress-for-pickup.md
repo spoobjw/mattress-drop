@@ -13,7 +13,7 @@ last_checked: 2026-12-24
 
 ## Which cities require a mattress bag for bulk pickup? {#city-rules}
 
-Rules vary widely by city, and even inside the same city, curbside pickup and transfer-station drop-off often follow different rules. Here is what seven major US cities and municipal haulers state on their own pages:
+Rules vary widely by city, and even inside the same city, curbside pickup and transfer-station drop-off often follow different rules. Here is what eight major US cities and municipal haulers state on their own pages:
 
 | City / Hauler | Curbside pickup bag rule | Exact wording from official page | Self drop-off exception |
 | --- | --- | --- | --- |
@@ -23,7 +23,8 @@ Rules vary widely by city, and even inside the same city, curbside pickup and tr
 | **[Denver](/cities/denver-mattress-disposal/)** (DOTI Solid Waste) | **Required** (Large Item Pickup, every 9 weeks, max 5 large items) | "Mattresses and box springs (must be bagged and wrapped)" ([Denvergov.org](https://www.denvergov.org/My-Property/Recycle-Compost-Trash/Large-Item-Pickup)). | Private transfer stations & recyclers vary (**unverified**) |
 | **Boston** (Public Works — [MA ban](/states/massachusetts-mattress-ban/)) | **Conditional** (by appointment, 1–6 unit homes, max 10/year) | "Bag and fully seal mattresses that are soiled, dirty or have bed bugs, or they won't be collected"; "Rain or snow on pickup day? Bagging your mattress helps keep it recyclable" ([Boston.gov](https://www.boston.gov/departments/public-works/mattress-recycling)). | Clean dry mattresses don't require a bag for curbside recycling |
 | **Las Vegas / Southern Nevada** (Republic Services) | **Conditional** (every-other-week bulk pickup) | "Soiled mattresses must be wrapped in plastic" ([2026 Bulk Schedule PDF](https://www.republicservices.com/sites/default/files/legacy_documents/Muni/Southern%20Nevada/2026-Bulk-Wednesday-B.pdf)). Whether crews require bags on clean mattresses in practice is **unverified**. | Transfer station bagging rules **unverified** |
-| **[Houston](/cities/houston-mattress-disposal/)** (Solid Waste Mgmt.) | **None stated** (Heavy Trash, even-numbered months) | Lists "Mattresses and box springs" as accepted heavy trash with no bagging rule stated ([HoustonTX.gov](https://www.houstontx.gov/solidwaste/treewaste.html)). | None stated |
+| **[Houston](/cities/houston-mattress-disposal/)** (Solid Waste Mgmt.) | **None stated** (Heavy Trash, even-numbered months) | Lists "Mattresses and box springs" as accepted heavy trash with no bagging rule stated ([HoustonTX.gov](https://houstontx.gov/solidwaste/heavytrash)). | None stated |
+| **[Dallas](/cities/dallas-mattress-disposal/)** (Sanitation) | **None stated** (monthly brush and bulky pickup) | Lists "Mattresses" as accepted bulky items; set out between Thursday and Sunday before your collection week ([Dallas Sanitation](https://dallascityhall.com/departments/sanitation/Pages/brush_and_bulky.aspx), checked 2026-12-29). | **None stated**; cover loose materials when transporting ([Dallas self-haul](https://dallascityhall.com/departments/sanitation/Pages/Residential-Self-Haul-Disposal-Options.aspx)) |
 
 ### Color and labeling rules to watch
 
