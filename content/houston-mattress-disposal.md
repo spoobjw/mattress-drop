@@ -46,7 +46,7 @@ If you remember Houston alternating "junk waste" and "tree waste" months, note t
 
 **Between heavy trash months:** the city says, "If you need to dispose of materials between heavy trash months or over the curbside limits, use a Residential Drop‑Off locations (proof‑of‑address required)" ([Heavy Trash Collection](https://houstontx.gov/solidwaste/heavytrash.html)).
 
-**Holiday this week:** the city's [holiday schedule](https://houstontx.gov/solidwaste/holiday.html) says that on Christmas Day, Friday, December 25, "There will be no garbage, recycling, heavy trash or yard waste collection. Routes normally scheduled for Friday, Dec. 25, will be collected Saturday, Dec. 26." Christmas Eve has "Regular curbside collection services," but the Residential Drop-Off Centers are closed that day. On New Year's Day, Friday, January 1, 2027, the centers are closed again.
+**New Year's Day holiday:** the city's [holiday schedule](https://houstontx.gov/solidwaste/holiday.html), checked on 2026-12-30, says that on New Year's Day, Friday, January 1, 2027, "There will be no garbage or recycling collection today. Routes normally scheduled for Friday, Jan. 1, will be collected Saturday, Jan. 2." The Residential Drop-Off Centers and Recycling Centers are closed that day. For Saturday, January 2, the city says: "Crews will collect garbage, recycling, heavy trash and yard waste routes normally scheduled for Friday, Jan. 1." The centers "will reopen according to their regular operating schedules" that Saturday.
 
 ## Drop it off: Residential Drop-Off Centers {#drop-off}
 
@@ -105,7 +105,7 @@ Check before you haul one anywhere:
 - **Goodwill Houston:** its [donation page](https://www.goodwillhouston.org/donate/) doesn't mention mattresses, and we couldn't find its donation guidelines tonight, so its rule is **unverified**. Our [Goodwill guide](/donate/does-goodwill-take-mattresses/) notes that Goodwill Houston's page didn't load when we checked on 2026-12-07. Nearby, [Goodwill Beaumont](https://goodwilltxla.org/donate-recycle/) says "We cannot accept mattresses & box springs in Texas."
 - **The Furniture Bank:** it takes mattresses for a fee, as described [above](#recycle), and reuses those "in great condition." For furniture banks in other cities, see [where to donate a mattress](/donate/where-to-donate-a-mattress/).
 
-Elsewhere in Texas, Dallas collects mattresses every month from standalone homes, townhomes and duplexes, but not from apartments or condos; see [Dallas mattress disposal](/cities/dallas-mattress-disposal/).
+Elsewhere in Texas, Dallas collects mattresses every month from standalone homes, townhomes and duplexes, but not from apartments or condos; see [Dallas mattress disposal](/cities/dallas-mattress-disposal/). In Austin, bulk collection is by appointment, and the city's Recycle and Reuse Center doesn't accept mattresses; see [Austin mattress disposal](/cities/austin-mattress-disposal/).
 
 ## How we checked
 
